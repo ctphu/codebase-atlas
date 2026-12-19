@@ -1,0 +1,3 @@
+ALTER TABLE invoices ADD COLUMN due_date DATE;
+ALTER TABLE customers ADD COLUMN phone VARCHAR(30);
+ALTER TABLE customers DROP COLUMN phone;
